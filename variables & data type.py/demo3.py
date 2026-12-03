@@ -2,7 +2,7 @@ name = "Vikas"
 
 maths = 100
 
-science = 100
+science = 10
 
 english = 99
 
