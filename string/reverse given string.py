@@ -8,4 +8,4 @@ s = input("vikas: ")
 
 reverse = s[::-1]
 
-print(reverse)
+print("Reverse string:",reverse)
